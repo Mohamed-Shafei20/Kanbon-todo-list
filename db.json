@@ -1,0 +1,26 @@
+{
+  "tasks": [
+    {
+      "id": "task-2",
+      "title": "Build login page",
+      "description": "Add validation and error handling",
+      "priority": "MEDIUM",
+      "columnId": "inProgress"
+    },
+    {
+      "id": "task-4",
+      "title": "Write unit tests",
+      "description": "Cover all utility functions",
+      "priority": "LOW",
+      "columnId": "review"
+    },
+    {
+      "id": "sZ1Fukx5ync",
+      "title": "shevoooo",
+      "description": "helllo mohamed shafei",
+      "priority": "HIGH",
+      "columnId": "backlog"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
